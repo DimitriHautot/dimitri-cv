@@ -478,7 +478,7 @@
       content: |
         General education
 
-- title: Licenses & certifications
+- title: Licenses, trainings & certifications
   items:
     - header: Issued August 2025 by Cefora
       title: "IA au travail: maîtrisez les bases pour maximiser votre impact"
@@ -487,4 +487,12 @@
     - header: Issued December 2023 by edX
       title: "WAI0.1x: Introduction to Web Accessibility"
       link: https://courses.edx.org/certificates/ccd5cbbd7dcc4d1b8afe773396a0fe9f
+      ruler: false
+    - header: Issued December 2026 by Microsoft
+      title: "Principes fondamentaux de GitHub Copilot, partie 1 de 2"
+      link: https://learn.microsoft.com/fr-fr/users/dimitrihautot/achievements/8myhs75w
+      ruler: false
+    - header: Issued December 2026 by Microsoft
+      title: "Principes fondamentaux de GitHub Copilot, partie 2 de 2"
+      link: https://learn.microsoft.com/fr-fr/users/dimitrihautot/achievements/8mrysenw
       ruler: false
